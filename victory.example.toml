@@ -1,0 +1,35 @@
+# Copy to `victory.toml` (git-ignored) and point it at YOUR files.
+# Every path must be OUTSIDE the repository; the tools refuse otherwise.
+# Environment variables (shown below) take precedence over this file.
+# VICTORY_CONFIG selects a different config file.
+
+[paths]
+# Your own dump of the title.     env: VICTORY_GAME_DIR
+game_dir = 'D:\victory-data\game'
+
+# Derived data. Default: %LOCALAPPDATA%\victory\cache.   env: VICTORY_CACHE_DIR
+# cache_dir = 'D:\victory-data\cache'
+
+# What titles save (persistent local storage), kept apart from the cache.
+# Default: %LOCALAPPDATA%\victory\data.   env: VICTORY_DATA_DIR
+# data_dir = 'D:\victory-data\data'
+
+# Other Xbox Series titles used to test platform-level code.
+# env: VICTORY_TEST_TITLES (separated by ';')
+test_titles = []
+
+# ---------------------------------------------------------------------------
+# VIctory Iris Xe 720p Edition 0.3.0 — Runtime Environment Reference (Windows)
+# ---------------------------------------------------------------------------
+# Set these as environment variables or use `Play-Iris-Xe-720p.cmd`:
+#   VICTORY_FORCE_720P=1             # Forced 720p internal rendering (default ON in 0.3.0; 0 disables)
+#   VICTORY_RENDER_WIDTH=1280        # Internal rendering width reported to DXGI/title
+#   VICTORY_RENDER_HEIGHT=720        # Internal rendering height reported to DXGI/title
+#   VICTORY_OUTPUT_WIDTH=1920        # Optional swapchain output width (aspect-preserved)
+#   VICTORY_OUTPUT_HEIGHT=1080       # Optional swapchain output height (aspect-preserved)
+#   VICTORY_SCALE_FILTER=linear      # Resampling filter: linear | point
+#   VICTORY_MESH_EMUL=auto           # auto -> compute emulation on Intel Iris Xe (Xe-LP)
+#   VICTORY_MESH_RING_MB=32          # Intermediate Mesh-to-Compute ring budget in MiB
+#   VICTORY_INPLACE=0                # Keep off on Xe-LP UMA to avoid OpenExistingHeapFromAddress1 faults
+#   VICTORY_MAX_GPU_MEMORY_MB=5120   # Optional WDDM shared memory cap on 16 GB RAM laptops
+#   VICTORY_GPU_DIAGNOSTICS=1        # Full DRED breadcrumbs + page-fault report on 0x887A0005
